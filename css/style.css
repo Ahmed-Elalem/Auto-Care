@@ -1,0 +1,1032 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body {
+    background-color: black;
+}
+
+.header {
+    width: 100%;
+    height: 50px;
+    background-color:rgba(65, 65, 65, 0.836);
+    position: fixed;
+    z-index: 10000000000000;
+}
+
+.header i {
+    font-size: 35px;
+    color: rgb(194, 194, 194);
+    margin-top: 6px;
+    margin-left: 20px;
+    margin-right: 20px;
+    float: left;
+}
+
+.header .search {
+    position: relative;
+    float: left;
+    display: inline-block;
+    height: 100%;
+    margin-top: 10px;
+}
+
+.header .search input {
+    border-radius: 15px;
+    width: 300px;
+    height: 30px;
+    outline: 2px solid #7e1c1c ;
+    border: 2px solid rgb(75, 75, 75);
+    background-color: rgb(207, 207, 207);
+}
+
+.header a {
+    text-decoration: none;
+    color: white;
+}
+
+.header .search i {
+    font-size: 20px;
+    position: absolute;
+    left: 2px;
+    color: black;
+}
+
+.header ul {
+    float: right;
+    color: white;
+    list-style-type: none;
+    width: fit-content;
+    height: 100%;
+}
+
+.header .general li {
+    float: left;
+    height: 100%;
+    text-align: center;
+    margin-right: 30px;
+    font-size: 20px;
+    padding-top:10px ;
+    position: relative;
+    cursor: pointer;
+}
+
+.header ul li::before {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 3px;
+    left: 0;
+    bottom: 5px;
+    background-color: #7e1c1c;
+
+}
+
+.header ul li:hover::before {
+    width: 100%;
+    transition: 0.4s;
+
+}
+
+.header .ul .list-button {
+    position: relative;
+}
+
+.header .list {
+    position: absolute;
+    width: 160px;
+    background-color: rgb(75, 75, 75);
+    height: 160px;
+    border-radius: 15px;
+    top: 40px;
+    outline: #7e1c1c solid 2px ;
+    border: 2px solid rgb(75, 75, 75);
+    opacity: 0;
+}
+.header .general .list li {
+   height: 50px;
+   margin-top: 1px;
+   margin-left: 4px;
+
+}
+
+
+.header ul .list-button:hover .list {
+    opacity: 1;
+    transition: 0.4s;
+} 
+
+
+
+/*///////////////////////////////////////////////*/
+
+.home {
+    background-image: url(../images/home-background.jpg);
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 1;
+}
+
+.home .description {
+    text-align: center;
+    position: absolute;
+    color: white;
+    z-index: 20;
+    width: 1000px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.home .description h2 {
+    font-size: 50px;
+    margin-bottom: 20px;
+    word-spacing: 2px;
+}
+
+.home .description p {
+    color: rgb(182, 181, 181);
+}
+
+.home .description button {
+    width: 150px;
+    height: 40px;
+    margin-top: 20px;
+    font-size: 20px;
+    border-radius: 15px;
+    border: none;
+    outline: none;
+    background-color: #7e1c1c;
+    color: black;
+}
+
+.home .description .btn2 {
+    background-color: rgb(75, 75, 75);
+    color: white;
+}
+
+.home .description button:hover {
+    opacity: 0.6;
+    transition: 0.4s;
+}
+
+
+
+
+/*//////////////////////////////////////////////////*/
+
+
+
+.welcome {
+    width: 100%;
+    height: 100vh;  
+    background-color: white;
+    text-align: center;
+}
+
+.main-h2 {
+    padding-top: 100px;
+    font-size: 40px;
+    position: relative;
+    width: fit-content;
+    margin: auto;
+}
+
+.main-h2::before {
+    content: "";
+    position: absolute;
+    width: 150px;
+    height: 5px;
+    background-color: #7e1c1c;
+    left: 50%;
+    top: 120%;
+    transform: translate(-50%, -50%);
+    
+}
+
+.welcome .cards {
+    float: left;
+    margin-top: 180px;
+
+}
+
+.welcome .cards .card {
+    display: inline-block;
+    width: 350px;
+    height: 250px;
+    border: #7e1c1c 2px solid;
+    border-radius: 15px;
+    margin-left: 200px;
+    position: relative;
+}
+
+.welcome .cards .card .card-overlay {
+    width: 0;
+    height: 0;
+    background-color: rgba(75, 75, 75, 0.774);
+    border-radius: 15px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.welcome .cards .card:hover .card-overlay {
+    width: 100%;
+    height: 100%;
+    transition: 0.4s;
+}
+
+.welcome .cards .card-content {
+    z-index: 5;
+    position: absolute;
+    left: 24px;
+}
+
+.welcome .cards .card i {
+    color: #7e1c1c;
+    margin-top: 30px;
+    font-size: 30px;
+}
+
+.welcome .card h2 {
+    padding-top: 20px;
+}
+
+.welcome .card:hover h2{
+    color: white;
+    transition: 0.3s;
+}
+
+.welcome .card:hover p{
+    color: black;
+    transition: 0.3s;
+}
+
+.welcome .card p {
+    color: rgb(75, 75, 75);
+    padding-top: 30px;
+    margin-bottom: 50px;
+}
+
+.welcome .card a {
+    text-decoration: none;
+    color: #7e1c1c;
+    font-weight: 600;
+}
+/*//////////////////////////////////////////////*/ 
+
+.featured {
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(75, 75, 75);
+}
+
+.featured h2 {
+    color: white;
+}
+
+.featured .photos {
+    float: left;
+    width: 80%;
+    margin-left: 300px;
+    margin-top: 80px;
+
+}
+
+.featured .photos img {
+    width: 450px;
+    height: 300px;
+    padding: 10px;
+}
+
+.featured .photos .photo-card {
+    display: inline-block;
+    position: relative;
+    text-align: center;
+}
+
+.featured .photos .photo-card .photo-overlay {
+    position: absolute;
+    z-index: 1;
+    width: 95.5%;
+    height: 93.5%;
+    background-color: rgba(0, 0, 0, 0.514);
+    top: 10px;
+    left: 10px;
+    display: none; 
+}
+
+.featured .photos .photo-card:hover .photo-overlay {
+    display: inline-block;
+}
+.featured .photos .photo-card:hover .photo-content {
+    display: inline-block;
+}
+
+
+.featured .photos .photo-card .photo-content {
+    position: absolute;
+    top: 30px;
+    left: 105px;
+    z-index: 50;
+    display: none;
+}
+
+.featured .photos .photo-card .photo-content h2 {
+    font-size: 40px;
+}
+
+.featured .photos .photo-card .photo-content p {
+    color: rgb(182, 181, 181);
+    font-size: 20px;
+    font-weight: 700;
+    margin-top: 60px;
+}
+
+.featured .photos .photo-card .photo-content i{
+   background-color: #c5c5c5;
+    color: #7e1c1c;
+    width: 60px;
+    height: 27px;
+    border-radius: 10px;
+    padding: 5px;
+    margin-top: 62px;
+    cursor: pointer;
+}
+
+/* /////////////////////////////////////////////// */
+
+.offer {
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+}
+
+.offer .cards {
+    width: 80%;
+    height: 70%;
+    margin-left: 200px;
+    margin-top: 100px;
+
+    float: left;
+    overflow: hidden;
+}
+
+.offer .cards .card {
+    width: 30%;
+    height: 40%;
+    border: #7e1c1c 2px solid;
+    display: inline-block;
+    margin: 23px;
+    border-radius: 5px;
+    float: left;
+    position: relative;
+}
+
+.offer .card .icon {
+    height: 100%;
+    width: 50px;
+    display: inline-block;
+    top: 0;
+    position: absolute;
+    z-index: 5;
+}
+
+.offer i {
+    font-size: 35px;
+    padding-top: 30px;
+    padding-left: 10px;
+    color: #7e1c1c;
+}
+
+.offer .content {
+    position: absolute;
+    left: 60px;
+    top: 30px;
+    z-index: 3;
+}
+
+.offer h3 {
+    font-size: 25px;
+    padding: 10px;
+}
+
+.offer p {
+    font-size: 20px;
+    color: rgb(75, 75, 75);
+    margin-top: 30px;
+    width: 280px;
+    padding-left: 10px;
+}
+
+.offer .cards .card .overlay {
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+}
+
+.offer .cards .card:hover .overlay {
+    width: 100%;
+    transition: 0.5s;
+    height: 100%;
+}
+
+.offer .cards .card:hover .content h3 {
+    color: white ;
+    transition: 0.5s;
+}
+
+.offer .cards .card:hover .content p {
+    color: black;
+}
+
+
+
+/*//////////////////////////////////////////////*/
+
+
+.why {
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+    position: relative;
+}
+
+.why .why-content {
+    width: 45%;
+    height: 60%;
+    position: absolute;
+    top: 100px;
+    left: 0;
+    padding-left: 250px;
+}
+
+.why .image-content {
+    width: 50%;
+    height: 60%;
+    position: absolute;
+    top: 100px;
+    right: 0;
+    padding-left: 300px;
+}
+
+.why .image-content img {
+    width: 400px;
+    height: 600px;
+}
+
+.why .why-content h2 {
+    font-size: 45px;
+    font-weight: 500;
+    margin-bottom: 100px;
+    position: relative;
+}
+
+.why .why-content h2::before {
+    content: "";
+    width: 87px;
+    height: 5px;
+    position: absolute;
+    bottom: -25px;
+    background-color: #7e1c1c;
+}
+
+.why .why-content p {
+    color: rgb(138, 138, 138);
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+.why .why-content .check {
+    margin-bottom: 20px;
+}
+
+.why .why-content .check i {
+    color: #7e1c1c;
+}
+
+.why .why-content .check span {
+    color: rgb(75, 75, 75);
+}
+
+.why .image-content .dots {
+    position: absolute;
+    bottom: -100;
+    right: 405;
+}
+
+.why .image-content .dots i {
+    font-size: 20px;
+    color: rgb(75, 75, 75);
+}
+
+.why .image-content .dots .dot-1 {
+    color: #7e1c1c;
+}
+
+.why .image-content .dots i:hover {
+    color: #7e1c1c;
+    transition: 0.4s;
+}
+
+/*///////////////////////////////////////////////////*/
+
+.coffee {
+    width: 100%;
+    height: 400px;
+    background-color: #7e1c1c;
+    background-image: url(../images/background-2.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    position: relative;
+}
+
+.coffee .container {
+    width: 80%;
+    margin: auto;
+}
+
+
+.coffee .container .section {
+    text-align: center;
+    width: 25%;
+    float: left;
+    position:relative;
+    z-index: 5;
+    padding-top: 150px;
+}
+
+.coffee .container .section i {
+    color: #a01d1d;
+    font-size: 40px;
+    padding-bottom: 10px;
+}
+
+.coffee .container .section h4 {
+    font-size: 20px;
+    font-weight: 400;
+    color: rgb(230, 230, 230);
+    margin-top: 5px;
+}
+
+.coffee .container .section span {
+    font-size: 20px;
+    color: rgb(224, 224, 224);
+    font-weight: 400;
+    padding-left: 10px;
+    margin-top: 5px;
+}
+
+.coffee .overlay {
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.7);
+    top: 0;
+    height: 100%;
+    width: 100%;
+    z-index: 1;
+}
+
+/*////////////////////////////////////////////////////////////////*/
+
+.pricing {
+    width: 100%;
+    background-color: white;
+    height: 90vh;
+}
+
+.pricing .container {
+    width: 80%;
+    margin: auto;
+    height: 70%;
+    margin-top: 90px;
+}
+
+.pricing .container .table {
+    float: left;
+    text-align: center;
+    width: 25%;
+    margin-left: 95px;
+    border:#7e1c1c 2px solid;
+    height: 80%;
+    border-radius: 15px;
+    position: relative;
+}
+
+.pricing .container .table h3 {
+    font-size: 25px;
+    font-weight: 400;
+    margin-top: 40px;
+    position: relative;
+    z-index: 5;
+}
+
+.pricing .container .table .price {
+    width: 90px;
+    height: 90px;
+    margin: auto;
+    border: #7e1c1c 1px solid;
+    border-radius: 50%;
+    margin-top: 20px;
+    position: relative;
+    z-index: 6;
+}
+
+.pricing .container .table .price h3 {
+    margin-top: 0;
+    padding-top: 20px;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.pricing .container .table .price p {
+    font-size: 15px;
+    font-weight: 400;
+    margin-top: 0;
+}
+
+.pricing .container .table p {
+    font-size: 20px;
+    margin-top: 40px;
+    font-weight: 400;
+    position: relative;
+    z-index: 10;
+}
+
+.pricing .container .table button {
+    width: 140px;
+    height: 30px;
+    font-size: 18px;
+    margin-top: 20px;
+    border: #7e1c1c 2px solid;
+    outline: 0;
+    border-radius: 5px;
+    background-color: rgb(75, 75, 75);
+    color: white;
+    padding-bottom: 3px;
+    cursor: pointer;
+    position: relative;
+    z-index: 1000;
+}
+
+.pricing .container .table .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0;
+    border-radius: 13px;
+    z-index: 1;
+    background-color: rgb(182, 181, 181);
+}
+
+.pricing .container .table:hover .overlay {
+    height: 100%;
+    transition: 0.5s;
+}
+
+.pricing .container .table:hover h3 {
+    color: #7e1c1c;
+    transition: 0.5s;
+}
+
+.pricing .container .table:hover .price {
+    /* width: 100px;
+    height: 100px; */
+    border: #a01d1d; 
+    outline: 4px solid #a01d1d;
+    transition: 0.5s
+}
+
+
+/*/////////////////////////////////////////////////////*/
+
+.duo {
+    width: 100%;
+    height: 400px;
+    background-image: url(../images/background-1.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    position: relative;
+}
+
+.duo .container {
+    width: 80%;
+    margin: auto;
+    position: relative;
+}
+
+.duo .container .duo-f {
+    width: 50%;
+    float: left;
+    padding-top: 120px;
+    padding-left: 120px;
+}
+
+.duo .duo-f .duo-content{
+    position: relative;
+    z-index: 10;
+} 
+.duo .duo-f .duo-content h3 {
+    position: absolute;
+    color: white;
+    top: 25px;
+    left: 120px;
+    font-size: 25px;
+    word-spacing: 5px;
+}
+
+.duo .duo-f .duo-content h5 {
+    position: absolute;
+    color: #7e1c1c;
+    top: 50;
+    left: 120;
+    font-size: 28px;
+    letter-spacing: -1px;
+}
+
+.duo img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.duo .container .overlay {
+    width: 100%;
+    height: 400px;
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    left: 0;
+}
+
+.duo .container .duo-f p {
+    color: bisque;
+    font-size: 17px;
+    text-transform: capitalize;
+    position: relative;
+    z-index: 10000;
+}
+
+/*////////////////////////////////////////////////////////////*/
+
+.team {
+    background-color: white;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.team .container {
+    width: 80%;
+    height: 100%;
+    margin: auto;
+}
+
+.team .container .our-card {
+    text-align: center;
+    float: left;
+    width: 30%;
+    height: 60%;
+    background-color: rgb(153, 153, 153);
+    margin-top: 100px;
+    margin-left: 45px;
+    border-radius: 15px;
+    border: #7e1c1c 2px solid;
+    position: relative;
+}
+
+.team .container .our-card .our-img {
+    position: relative;
+}
+
+.team .container .our-card .our-img img {
+    width: 300px;
+    height: 340px;
+    margin-top: 20px;
+}
+
+.team .container .our-card .our-img .icons {
+    width: 40px;
+    height: 120px;
+    position: absolute;
+    top: 20px;
+    right: 77;
+    display: none;
+    z-index: 10550;
+}
+
+
+.team .container .our-card .our-img i {
+    background-color: #7e1c1cef;
+    color: rgb(75, 75, 75);
+    width: 40px;
+    height: 40px;
+    font-size: 25px;
+    padding-top: 7px;
+}
+
+.team .container h3 {
+    margin-top: 40px;
+    font-size: 35px;
+    position: relative;
+    z-index: 1000;
+}
+
+.team .container p {
+    font-size: 25px;
+    color: rgb(37, 37, 37);
+    margin-top: 30px;
+    position: relative;
+    z-index: 100;
+}
+
+.team .container .our-card .overlay {
+    width: 100%;
+    height: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 12px;
+    color: rgba(61, 61, 61, 0.363);
+}
+
+.team .container .our-card:hover .overlay {
+    height: 100%;
+    transition: 0.5s;
+}
+
+.team .container .our-card:hover .icons {
+    display: block;
+}
+
+.team .container .our-card:hover h3 {
+    color: #a71f1f;
+    transition: 0.5s;
+}
+
+.team .container .our-card:hover p {
+    color: white;
+    transition: 0.5s;
+}
+
+/*//////////////////////////////////////////////////////////////////////*/
+
+.news {
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+    overflow: hidden;
+}
+
+.news .container {
+    width: 80%;
+    height: 80%;
+    margin: auto;
+    margin-top: 80px;
+}
+
+.news .container .new {
+    float: left;
+    text-align: center;
+    width: 30%;
+    height: 80%;
+    margin-left: 40px;
+    border: 2px solid #7e1c1c;
+    border-radius: 15px;
+    position: relative;
+}
+
+.news .container .new img {
+    width: 300px;
+    height: 320px;
+    border-radius: 15px;
+    margin-top: 30px;
+    position: relative;
+    z-index: 1005;
+}
+
+.news .new .social {
+    margin-top: 20px;
+    position: relative;
+    z-index: 1000;
+}
+
+.news .new .social i {
+    color: #7e1c1c;
+    margin-right: -5px;
+}
+
+.news .new .social span {
+    margin-right: 10px;
+    font-weight: 800;
+}
+
+.news .new h5 {
+    font-size: 20px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    position: relative;
+    z-index: 1508;
+}
+
+.news .new p {
+    font-weight:  800;
+    font-size: 15px;
+    word-spacing: 4px;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 15080;
+    color: rgb(87, 87, 87);
+}
+
+.news .new a {
+    text-decoration: none;
+    color: #7e1c1c;
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: 800;
+    position: relative;
+    z-index: 15508;
+}
+
+.news .new .overlay {
+    width: 100%;
+    height: 0;
+    position: absolute;
+    z-index: 1;
+    background-color:  rgba(61, 61, 61, 0.663);
+    border-radius: 12px;
+}
+
+.news .new:hover .overlay {
+    height: 100%;
+    transition: 0.5s;
+}
+
+.news .new:hover p {
+    color: #7e1c1c;
+    transition: 0.4s;
+}
+
+.news .new:hover h5 {
+    color: white;
+    transition: 0.4s;
+}
+
+/*/////////////////////////////////////////////////////////////////////////*/
+
+.last {
+    width: 100%;
+    height: 40%;
+    text-align: center;
+    background-color: rgb(75, 75, 75);
+}
+
+.last img {
+    width: 280px;
+    height: 200px;
+    margin-top: 25px;
+    border-radius: 15px;
+}
+
+.last i {
+    background-color: rgb(138, 138, 138);
+    color: #7e1c1c;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-top: 20px;
+    font-size: 35px;
+    padding-top: 10px;
+}
+
+.last p {
+    margin-top: 20px;
+    letter-spacing: -0.4px;
+    font-size: 14px;
+}
+
+.last span {
+    font-weight: 800;
+}
+
+.last i:hover {
+    background-color: rgb(116, 116, 116);
+    transition: 0.5s;
+}
